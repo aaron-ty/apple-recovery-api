@@ -1,0 +1,63 @@
+.
+├── .env
+├── .env.dev
+├── .env.prod
+├── .gitignore
+├── Dockerfile.dev
+├── Dockerfile.prod
+├── README.md
+├── docker-compose.dev.yml
+├── docker-compose.prod.yml
+├── main.py
+├── program_tree.txt
+├── requirements.txt
+└── src
+    ├── __init__.py
+    ├── api
+    │   ├── __init__.py
+    │   ├── controllers
+    │   │   └── search_controller.py
+    │   └── v1
+    │       ├── __init__.py
+    │       ├── endpoints
+    │       │   ├── __init__.py
+    │       │   └── search.py
+    │       └── models
+    │           ├── __init__.py
+    │           └── response.py
+    ├── core
+    │   ├── __init__.py
+    │   ├── config.py
+    │   └── logging.py
+    ├── domain
+    │   ├── __init__.py
+    │   ├── entities
+    │   │   ├── __init__.py
+    │   │   ├── apple_account.py
+    │   │   └── captcha_task.py
+    │   ├── exceptions
+    │   │   └── apple_exceptions.py
+    │   ├── repositories
+    │   │   ├── __init__.py
+    │   │   └── session_repository.py
+    │   ├── services
+    │   │   ├── __init__.py
+    │   │   ├── apple_search_service.py
+    │   │   └── captcha_service.py
+    │   └── value_objects
+    │       ├── __init__.py
+    │       ├── email.py
+    │       └── phone.py
+    ├── infrastructure
+    │   ├── __init__.py
+    │   ├── http
+    │   │   ├── __init__.py
+    │   │   ├── apple_client.py
+    │   │   └── captcha_client.py
+    │   └── parsers
+    │       ├── __init__.py
+    │       └── apple_parser.py
+    └── logs
+        └── apple_recovery.log
+
+17 directories, 43 files
